@@ -13,7 +13,7 @@
 <p>
   
 <p align="center">
-  <img src="https://storage.ko-fi.com/cdn/useruploads/display/c7b6a44b-022e-428d-a8b8-e7a9f81e5cee_ghostie_idle_inactive.gif" height="50">
+  <img src="c7b6a44b-022e-428d-a8b8-e7a9f81e5cee_ghostie_idle_inactive.gif" height="50">
 </p>
 
 
