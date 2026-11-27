@@ -21,10 +21,10 @@
 
 <img src="cesar-profile.svg" width="800" />
 
-## Info
+## Informações
 
 ```python
-desenvolvedora = {
+desenvolvedor = {
     "localizacao": "Fortaleza, CE - Brasil",
     "cargo": "Desenvolvedora Full-Stack",
     "empresa": "NPI Assistência Técnica",
@@ -56,7 +56,7 @@ desenvolvedora = {
 </td></tr>
 <tr><td align="center">
 
-<img src="https://skillicons.dev/icons?i=js,nodejs,python&perline=7" />
+<img src="https://skillicons.dev/icons?i=postgres,html,css,js,python&perline=7" />
 
 </td></tr>
 <tr><td align="center">
@@ -66,7 +66,7 @@ desenvolvedora = {
 </td></tr>
 <tr><td align="center">
 
-<img src="https://skillicons.dev/icons?i=figma,docker,linux,vercel,git&perline=7" />
+<img src="https://skillicons.dev/icons?i=figma,linux,netlify,git&perline=7" />
 <br/>
 
 </td></tr>
