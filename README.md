@@ -27,7 +27,7 @@
 desenvolvedora = {
     "localizacao": "Fortaleza, CE - Brasil",
     "cargo": "Desenvolvedora Full-Stack",
-    "empresa": "Focus Tech",
+    "empresa": "NPI Assistência Técnica",
     "formacao": "Técnico em Desenvolvimento de Sistemas — EEEP Mário Alencar",
     "foco": [
         "Arquitetura de sistemas Full-Stack",
@@ -41,7 +41,7 @@ desenvolvedora = {
 }
 ```
 
-> Desenvolvedora Full Stack em formação. Técnica em Desenvolvimento de Sistemas pela EEEP Mário Alencar (Fortaleza/CE). Estagiária na Focus Tecnologia. Fundadora do Voluntários Focus. Foco em arquitetura de sistemas Full-Stack e modelagem eficiente de dados. Tenho experiência no desenvolvimento de APIs RESTful de alta performance, integração de sistemas distribuídos e automação de processos.
+> Desenvolvedor Full Stack em formação. Técnico em Desenvolvimento de Sistemas pela EEEP Mário Alencar (Fortaleza/CE). Estagiário na NPI - Soluções em Tecnologia. Foco em arquitetura de sistemas Full-Stack e modelagem eficiente de dados. Tenho experiência no desenvolvimento de APIs RESTful de alta performance, integração de sistemas distribuídos e automação de processos.
 
 ---
 
