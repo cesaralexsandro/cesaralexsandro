@@ -19,7 +19,7 @@
 
 ## Sobre Mim
 
-<img src="cesar-profile.svg" width="700" />
+<img src="cesar-profile.svg" width="800" />
 
 ## Info
 
